@@ -1,1 +1,3 @@
 Welcome to the **legosort** wiki!
+
+To start using **legosort**, follow README.md!
